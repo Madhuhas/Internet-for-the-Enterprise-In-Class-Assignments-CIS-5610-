@@ -1,0 +1,33 @@
+<!-- Sai Madhuhas Kotini -->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Assignment 9</title>
+    </head>
+        <body>
+            <script>
+                var color = prompt("Please enter a color:");
+                document.body.style.backgroundColor = color;
+            </script>
+<h1>Javascript Array Manipulation</h1>
+<script src="KotiniWeek15.js"></script>
+</head>
+<body>
+    <form id="inputForm">
+        <label for="arrayInput">Enter an array of integers (comma-separated):</label><br>
+        <input type="text" id="arrayInput" name="arrayInput"><br><br>
+        <label for="targetNumber">Enter a target number:</label><br>
+        <input type="number" id="targetNumber" name="targetNumber"><br><br>
+        <input type="button" value="Submit" onclick="processInput()">
+    </form>
+    <h2>Results</h2>
+    <div>
+        <p><strong>Original array:</strong> <span id="originalArray"></span></p>
+        <p><strong>Cubed array:</strong> <span id="cubedArray"></span></p>
+        <p><strong>Sorted and reversed array:</strong> <span id="sortedReversedArray"></span></p>
+        <p><strong>Index of the number in original array:</strong> <span id="indexOfElement"></span></p>
+    </div>
+</body>
+</html>

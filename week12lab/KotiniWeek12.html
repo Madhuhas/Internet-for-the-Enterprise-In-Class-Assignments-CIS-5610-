@@ -1,0 +1,50 @@
+<!-- Sai Madhuhas Kotini -->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>My Website</title>
+        <script type="text/javascript">
+            document.write("<h1 style ='color: red'>");
+                // Welcome message to the website
+            document.write("Welcome to my website!");
+            // Prompt the user to enter the current day
+             var day;
+             day = window.prompt("Please enter todays date");
+             document.writeln("<h1>You entered: Today is "+day+ "!</h1>")
+             // Prompt the user to enter their name
+             var name;
+             name = window.prompt("Please enter your name");
+             document.writeln("<h1>Hello " + name + "!</h1>" )
+             // Prompt the user to enter three integers
+            var firstNumber;
+            var secondNumber;
+            var thirdNumber
+            var number1;
+            var number2;
+            var number3
+            var sum;
+            firstNumber=window.prompt("enter first integer");
+            secondNumber=window.prompt("enter second integer");
+            thirdNumber=window.prompt("enter third initeger");
+            // Parse the input from strings to integers and calculate the sum
+            number1=parseInt(firstNumber);
+            number2=parseInt(secondNumber);
+            number3=parseInt(thirdNumber);
+            sum = number1+number2+number3;
+            // Display the entered integers and the sum
+            document.writeln("<h1>Entered integers: "+number1+","+number2+","+number3+"</h1>");
+            document.writeln("<h1>sum of the integers: "+sum+" </h1>");
+            // Prompt the user to enter their favorite color
+            var color;
+            color=window.prompt("What is your favorite color?");
+            // Display messages based on the user's input
+            if (color=="red")
+            document.write("<h1>red as fire")
+            if (color=="blue"){
+                document.write("<h1>Blue as the sky")
+            } else {document.write("<h1>I like colors too, but I prefer Red.")}
+        </script>
+    </head>
+</html>

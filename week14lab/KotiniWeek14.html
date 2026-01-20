@@ -1,0 +1,73 @@
+<!-- Sai Madhuhas Kotini -->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Assignment 8</title>
+        <body>
+<h1>Assignment 8: Functions</h1>
+
+<h3>Maximum Function</h3>           
+<label for="num1">Number 1:</label>
+<input type="text" id="num1" name="num1">
+<br>
+<label for="num2">Number 2:</label>
+<input type="text" id="num2" name="num2">
+<br>
+<label for="num3">Number 3:</label>
+<input type="text" id="num3" name="num3">
+<br>
+<button onclick="displayMaximum()">Find Maximum</button>
+<br>
+<div id="result"></div>
+
+<h3>Random Function</h3>
+<button onclick="displayRandom()">Generate Random Number</button>
+<br>
+<div id="random"></div>
+
+<h3>Factorial Function</h3>
+<label for="pnum">Enter a positive integer:</label>
+<input type="text" id="pnum" name="pnum">
+<br>
+<button onclick="factorial()">Calculate Factorial</button>
+<br>
+<div id="fact"></div>
+
+        
+        <script type="text/javascript">
+            function findMaximum(num1, num2, num3) {
+  let max = Math.max(num1, num2, num3);
+  return max;
+}
+function displayMaximum() {
+  let num1 = parseFloat(document.getElementById("num1").value);
+  let num2 = parseFloat(document.getElementById("num2").value);
+  let num3 = parseFloat(document.getElementById("num3").value);
+ {
+    let max = findMaximum(num1, num2, num3);
+    document.getElementById("result").innerHTML = "The maximum number is: " + max;
+  }
+}
+
+function displayRandom() {
+  let random = Math.random();
+  random = Math.floor(random * 100) + 1;
+document.getElementById("random").innerHTML = "Generated Random number: " + random;
+}
+
+function factorial() {
+  let pnum = parseInt(document.getElementById("pnum").value);
+  let fact = 1;
+    for (let i = 1; i <= pnum; i++) {
+      fact = fact * i;
+    }
+    document.getElementById("fact").innerHTML = "Factorial of " + pnum + " is: " + fact;
+}
+
+            </script>
+        </body>
+    </head>
+
+        

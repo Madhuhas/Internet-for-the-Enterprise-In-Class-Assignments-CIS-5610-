@@ -1,0 +1,89 @@
+<!-- Sai Madhuhas Kotini -->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Assignment 7</title>
+        <script type="text/javascript">
+//for loop to display the numbers from 1 to 10
+document.write("<p style='color: red;'>Task 1</p>")
+for (let i = 1; i <= 10; i++) {
+        document.write("<p>" + i + "</p>");
+    }
+
+document.write("<p style='color: red;'>Task 2</p>")
+//sentinel-controlled loop to prompt the user to enter numbers repeatedly until they enter -1
+    var sum = 0;
+    var input;
+    input = window.prompt("Enter a number (-1 to quit):");
+    while (input!= -1) {
+        sum += parseInt(input);
+        document.write("<p>" + input + "</p>");
+        input = window.prompt("Enter a number (-1 to quit):");
+    }
+    document.write("<p>Sum of the entered numbers: " + sum + "</p>");
+
+document.write("<p style='color: red;'>Task 3</p>")
+//usage of increment and decrement operators
+    var num = 5;
+    document.write("<p>Initial value of num: " + num + "</p>");
+    num++;
+    document.write("<p>Value of num after incrementing: " + num + "</p>");
+    num--;
+    document.write("<p>Value of num after decrementing: " + num + "</p>");
+
+document.write("<p style='color: red;'>Task 4</p>")
+//user to enter their age and displays a message based on their age
+    var age = window.prompt("Please enter your age");
+    if (age < 18) {
+        document.write("<p>You are a minor.</p>");
+    } else if (age >= 18 && age <= 65) {
+        document.write("<p>You are an adult.</p>");
+    } else if (age > 65) {
+        document.write("<p>You are a senior citizen.</p>");
+    }
+
+document.write("<p style='color: red;'>Task 5</p>")
+//enter a day of the week and displays the corresponding day in words
+    var day = window.prompt("Enter a day of the week (1 for Monday, 2 for Tuesday, etc.)");
+    switch (day) {
+        case "1":
+            document.write("<p>Monday</p>");
+            break;
+        case "2":
+            document.write("<p>Tuesday</p>");
+            break;
+        case "3":
+            document.write("<p>Wednesday</p>");
+            break;
+        case "4":
+            document.write("<p>Thursday</p>");
+            break;
+        case "5":
+            document.write("<p>Friday</p>");
+            break;
+        case "6":
+            document.write("<p>Saturday</p>");
+            break;
+        case "7":
+            document.write("<p>Sunday</p>");
+            break;
+        default:
+            document.write("<p>Invalid input</p>");z
+    }
+
+document.write("<p style='color: red;'>Task 6</p>")
+//enter a number and displays a message based on the number's properties
+    var num = window.prompt("Please enter a number");
+    if (num % 2 == 0) {
+        document.write("<p>The number is even.</p>");
+        if (num % 5 == 0) {
+            document.write("<p>and it's divisible by 5</p>");
+        }
+    } else {
+        document.write("<p>The number is odd.</p>");
+    }
+</script>
+    </head>
+</html>

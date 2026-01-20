@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<!--Sai Madhuhas Kotini-->
+<!--Week2Lab2-->
+<html>
+    <head>
+<meta charset="utf-8">
+<title>Survey</title>
+    </head>
+
+    <body>
+        <p>Students were asked to rate the food in the cafeteria</p><!--Q2.a-->
+        <meter value="7" min="1" max="10">7 out of 10</meter>
+
+        <details><!--Q2.b-->
+            <summary>Survey Results</summary>
+            <p>An average rating of 7 out of 10 was obtained from the survey.</p>
+        
+         </details>
+
+          <label for="fname">First Name:</label><!--Q2.c-->
+<input type="text" id="fname" name="fname" autofocus>
+
+<input type="text" id="fname" name="fname" placeholder="First Name" autofocus>
+
+<label for="state">State:</label><!--Q2.e-->
+<input type="text" id="state" name="state" list="states">
+<datalist id="states">
+  <option value="KS">
+  <option value="MO">
+  <option value="DC">
+  <option value="TX">
+  <option value="NY">
+</datalist>
+
+<label for="quantity">Quantity (between 1 and 100):</label><!--Q2.f-->
+<input type="range" id="quantity" name="quantity" min="1" max="100">
+
+      </body>
+</html>
